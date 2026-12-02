@@ -1,0 +1,7 @@
+﻿city,source,total_listings,median_square_feet,median_rent_per_square_foot
+Toronto,Rentals.ca,53,850.0,3.54
+Toronto,Realtor.ca,54,700.0,3.88
+Vancouver,Rentals.ca,56,793.5,3.54
+Vancouver,Realtor.ca,60,761.0,4.38
+Montreal,Rentals.ca,52,800.0,2.11
+Montreal,Realtor.ca,31,988.0,2.62

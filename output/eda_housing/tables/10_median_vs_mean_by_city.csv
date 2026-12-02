@@ -1,0 +1,4 @@
+﻿city,total_listings,median_rent,mean_rent,mean_minus_median
+Toronto,114,2772.0,2947.0,175.0
+Vancouver,116,3000.0,3968.0,968.0
+Montreal,83,1890.0,2115.0,225.0

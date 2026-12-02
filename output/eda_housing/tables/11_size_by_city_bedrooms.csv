@@ -1,0 +1,16 @@
+﻿city,bedroom_group,total_listings,median_square_feet,median_rent_per_square_foot
+Toronto,Studio,5,400.0,4.38
+Toronto,1 bedroom,28,600.0,3.77
+Toronto,2 bedrooms,43,750.0,3.96
+Toronto,3 bedrooms,23,1100.0,3.5
+Toronto,4+ bedrooms,8,1100.0,3.2
+Vancouver,Studio,9,500.0,3.99
+Vancouver,1 bedroom,46,598.0,4.38
+Vancouver,2 bedrooms,37,900.0,4.07
+Vancouver,3 bedrooms,13,1240.0,3.8
+Vancouver,4+ bedrooms,11,2073.0,2.17
+Montreal,Studio,7,400.0,2.84
+Montreal,1 bedroom,22,650.0,2.33
+Montreal,2 bedrooms,34,940.0,2.22
+Montreal,3 bedrooms,16,1160.5,2.05
+Montreal,4+ bedrooms,4,2250.0,1.75

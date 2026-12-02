@@ -1,0 +1,17 @@
+﻿Metric,Value
+Listings used in the EDA,313
+Listings Toronto,114
+Listings Vancouver,116
+Listings Montreal,83
+Overall median rent,2600
+Median rent Toronto,2772.0
+Median rent Vancouver,3000.0
+Median rent Montreal,1890.0
+Median rent 1 bedroom Toronto,2016.0
+Median rent 1 bedroom Vancouver,2600.0
+Median rent 1 bedroom Montreal,1550.0
+Median rent 2 bedrooms Toronto,2800.0
+Median rent 2 bedrooms Vancouver,3500.0
+Median rent 2 bedrooms Montreal,2025.0
+Smallest group (city | bedrooms),Montreal | 4+ bedrooms
+Listings flagged as rent outliers,18

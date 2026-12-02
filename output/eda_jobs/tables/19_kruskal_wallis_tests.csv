@@ -1,0 +1,9 @@
+﻿comparison,groups,total_jobs,h_statistic,p_value,significant_at_5_percent
+Between cities (all roles),3,3378,63.59,1.56e-14,True
+Between roles (all cities),3,3378,307.43,1.75e-67,True
+Between cities | Data Analyst,3,1522,15.29,4.79e-04,True
+Between cities | Data Scientist,3,894,30.38,2.53e-07,True
+Between cities | Data Engineer,3,962,4.65,9.79e-02,False
+Between roles | Toronto,3,1563,162.15,6.17e-36,True
+Between roles | Vancouver,3,1273,76.15,2.92e-17,True
+Between roles | Montreal,3,542,64.01,1.26e-14,True

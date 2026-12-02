@@ -1,0 +1,4 @@
+﻿Metric,Value
+Records in jobs_clean_pre_Indicators.csv,3558
+Records after removing salaries flagged for review,3538
+Records after keeping one record per duplicate group,3378
