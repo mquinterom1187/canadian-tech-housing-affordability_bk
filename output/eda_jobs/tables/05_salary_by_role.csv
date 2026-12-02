@@ -1,0 +1,4 @@
+﻿job_role,total_jobs,median_salary,mean_salary,q1_salary,q3_salary,min_salary,max_salary,iqr_salary
+Data Analyst,1522,102000.0,112759.0,77500.0,137375.0,16640.0,400000.0,59875.0
+Data Scientist,894,131812.0,133938.0,92500.0,165300.0,20000.0,418920.0,72800.0
+Data Engineer,962,141278.0,147738.0,110688.0,175000.0,20000.0,400000.0,64312.0

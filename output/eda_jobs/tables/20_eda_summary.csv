@@ -1,0 +1,14 @@
+﻿Metric,Value
+Records in jobs_clean_pre_Indicators.csv,3558
+Records used in the EDA,3378
+Overall median salary,120000
+Median salary Toronto,126750.0
+Median salary Vancouver,118500.0
+Median salary Montreal,104994.0
+Median salary Data Analyst,102000.0
+Median salary Data Scientist,131812.0
+Median salary Data Engineer,141278.0
+Highest median (city | role),Toronto | Data Engineer
+Lowest median (city | role),Montreal | Data Analyst
+Smallest group (city | role),Montreal | Data Engineer
+Senior or lead titles (%),47.4

@@ -1,0 +1,14 @@
+﻿comparison,groups,total_listings,h_statistic,p_value,significant_at_5_percent
+Between cities (all listings),3,313,69.49,8.16e-16,True
+Between bedroom groups (all cities),5,313,104.95,8.67e-22,True
+Between cities | Studio,3,22,15.63,4.04e-04,True
+Between cities | 1 bedroom,3,100,41.62,9.19e-10,True
+Between cities | 2 bedrooms,3,116,40.41,1.67e-09,True
+Between cities | 3 bedrooms,3,52,24.79,4.13e-06,True
+Between cities | 4+ bedrooms,2,23,2.73,9.86e-02,False
+Between bedroom groups | Toronto,5,114,55.05,3.18e-11,True
+Between bedroom groups | Vancouver,5,116,57.69,8.84e-12,True
+Between bedroom groups | Montreal,4,83,38.08,2.72e-08,True
+Between sources | Toronto,2,114,0.11,7.40e-01,False
+Between sources | Vancouver,2,116,1.08,2.99e-01,False
+Between sources | Montreal,2,83,17.75,2.51e-05,True

@@ -1,0 +1,8 @@
+﻿rating,spearman_correlation,p_value,significant_at_5_percent
+rating_shopping,0.32,6.39e-05,True
+rating_groceries,0.17,3.39e-02,True
+rating_restaurants,0.37,3.53e-06,True
+rating_cafes,0.38,1.99e-06,True
+rating_transit,0.29,2.53e-04,True
+rating_parks,-0.14,8.15e-02,False
+rating_wellness,0.33,2.75e-05,True
