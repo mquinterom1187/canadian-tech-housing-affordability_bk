@@ -1,0 +1,19 @@
+﻿,Data Analyst,Data Scientist,Data Engineer,All roles
+Machine learning,1.5,13.4,4.2,5.4
+Python,0.7,1.1,2.6,1.4
+SQL,1.4,0.7,2.0,1.4
+Azure,0.7,0.9,2.1,1.2
+Excel,1.5,0.8,0.5,1.0
+AWS,0.4,0.8,2.1,1.0
+Databricks,0.8,0.8,1.2,0.9
+GCP,0.5,0.2,1.2,0.7
+ETL,0.6,0.1,1.4,0.7
+Power BI,0.6,0.2,0.5,0.5
+Spark,0.5,0.1,0.3,0.4
+Snowflake,0.4,0.1,0.7,0.4
+dbt,0.1,0.0,0.7,0.2
+Airflow,0.1,0.1,0.2,0.1
+Kafka,0.1,0.1,0.2,0.1
+Tableau,0.0,0.0,0.1,0.0
+SAS,0.0,0.0,0.0,0.0
+Looker,0.0,0.0,0.0,0.0

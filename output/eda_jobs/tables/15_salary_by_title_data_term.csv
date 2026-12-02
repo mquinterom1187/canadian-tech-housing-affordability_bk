@@ -1,0 +1,7 @@
+﻿job_role,title_has_data_term,total_jobs,median_salary
+Data Analyst,False,1093,95000.0
+Data Analyst,True,429,120500.0
+Data Scientist,False,551,125000.0
+Data Scientist,True,343,136000.0
+Data Engineer,False,750,140000.0
+Data Engineer,True,212,142675.0

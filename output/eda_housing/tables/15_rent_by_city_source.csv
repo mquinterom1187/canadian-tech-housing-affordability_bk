@@ -1,0 +1,7 @@
+﻿city,source,total_listings,median_rent,mean_rent,q1_rent,q3_rent,min_rent,max_rent,iqr_rent
+Toronto,Rentals.ca,54,2798.0,3059.0,2009.0,3500.0,1150,9950,1491.0
+Toronto,Realtor.ca,60,2650.0,2846.0,2238.0,3225.0,900,8800,988.0
+Vancouver,Rentals.ca,56,2998.0,3437.0,2475.0,4088.0,1350,9300,1612.0
+Vancouver,Realtor.ca,60,3200.0,4464.0,2472.0,4424.0,1500,30000,1951.0
+Montreal,Rentals.ca,52,1700.0,1816.0,1456.0,1931.0,850,4560,475.0
+Montreal,Realtor.ca,31,2425.0,2617.0,1900.0,2792.0,1300,6750,892.0

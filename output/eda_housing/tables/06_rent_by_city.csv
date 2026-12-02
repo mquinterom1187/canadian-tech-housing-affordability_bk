@@ -1,0 +1,4 @@
+﻿city,total_listings,median_rent,mean_rent,q1_rent,q3_rent,min_rent,max_rent,iqr_rent
+Toronto,114,2772.0,2947.0,2112.0,3499.0,900,9950,1386.0
+Vancouver,116,3000.0,3968.0,2472.0,4400.0,1350,30000,1928.0
+Montreal,83,1890.0,2115.0,1550.0,2494.0,850,6750,944.0

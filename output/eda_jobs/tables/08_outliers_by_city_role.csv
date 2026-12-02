@@ -1,0 +1,10 @@
+﻿city,job_role,total_jobs,salary_outliers,outlier_percentage
+Toronto,Data Analyst,612,13,2.1
+Toronto,Data Scientist,445,10,2.2
+Toronto,Data Engineer,506,14,2.8
+Vancouver,Data Analyst,685,14,2.0
+Vancouver,Data Scientist,264,0,0.0
+Vancouver,Data Engineer,324,8,2.5
+Montreal,Data Analyst,225,13,5.8
+Montreal,Data Scientist,185,5,2.7
+Montreal,Data Engineer,132,6,4.5
